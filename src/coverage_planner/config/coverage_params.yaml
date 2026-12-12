@@ -1,0 +1,5 @@
+coverage_node:
+  ros__parameters:
+    lane_spacing: 0.4        # [m] distance between parallel lanes
+    waypoint_step: 0.5       # [m] distance between waypoints along a lane
+    inflation_radius: 0.15   # [m] robot radius + safety margin
