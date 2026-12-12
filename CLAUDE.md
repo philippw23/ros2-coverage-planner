@@ -8,6 +8,8 @@ Coverage path planning in ROS 2. Part 1: TurtleBot3 + Nav2 in Gazebo. Part 2 (la
 
 This is a learning / portfolio project with a tight time budget (~5 h for Part 1). Prefer the simplest working solution over generality.
 
+**The user is learning ROS 2 with this project and writes the code themselves.** Do not implement nodes, the planner, launch files, configs or package files unless explicitly asked. Explain concepts, give hints, point to docs and review the user's code instead. Answer in German.
+
 ## Environment
 
 - The repo lives on Windows (`d:\Life\Projekte\ros2-coverage-planner`), but ROS 2 runs in **WSL2 Ubuntu 24.04** with **ROS 2 Jazzy**, **Gazebo Harmonic**, Nav2.
